@@ -1,0 +1,23 @@
+{
+  "name": "kyc-aml-test-framework",
+  "version": "1.0.0",
+  "description": "KYC and Anti-Money Laundering Banking Platform Test Framework - TechSpark Solutions",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --verbose --coverage",
+    "generate:kyc": "node src/data/kycDataGenerator.js",
+    "generate:aml": "node src/data/amlDataGenerator.js",
+    "generate:all": "node src/data/kycDataGenerator.js && node src/data/amlDataGenerator.js",
+    "report:rtm": "node src/reports/rtmReport.js",
+    "run:all": "npm run generate:all && npm test && npm run report:rtm"
+  },
+  "keywords": ["kyc", "aml", "testing", "synthetic-data", "jest", "banking"],
+  "author": "TechSpark Solutions",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.0.0"
+  }
+}
